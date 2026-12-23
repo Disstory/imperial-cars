@@ -1,0 +1,367 @@
+
+/* General Style */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+/* Header */
+header {
+    background-color: #1a1a1a;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: red;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 50px;
+    color: red;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.hero a {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+.hero a:hover {
+    background-color: white;
+    color: red;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #1a1a1a;
+    padding: 15px;
+}
+
+/* Featured Cars */
+
+.featured {
+    padding: 50px;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 35px;
+    color: red;
+}
+
+.car-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.car-card {
+    transition: 0.3s;
+    background-color: #222;
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    
+}
+.car-card:hover {
+    transform: translateY(-10px);
+    border: 1px solid red;
+}
+
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+
+    transition: 0.4s;
+}
+
+.car-card:hover img {
+    transform: scale(1.05);
+}
+
+.car-card h3 {
+    color: white;
+}
+
+.car-card h4 {
+    color: red;
+    font-size: 22px;
+}
+
+.car-card a {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.car-card a:hover {
+    background-color: darkred;
+}
+/* Featured Cars Layout */
+
+.featured {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+.car-card {
+    background: #1c1c1c;
+    width: 300px;
+    padding: 15px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    border-color: red;
+}
+
+.car-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+/* Contact Form */
+
+form {
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+form label {
+    color: white;
+    font-size: 16px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background-color: #222;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+form button {
+    background-color: red;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: darkred;
+}
+/* Responsive Design */
+.hero a:hover {
+    background-color: white;
+    color: red;
+    transform: scale(1.05);
+}
+.hero {
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.7)),
+        url("../images/hero.jpg");
+
+    background-size: cover;
+    background-position: center 60%;
+    background-repeat: no-repeat;
+
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: red;
+}
+
+@media (max-width: 768px) {
+    .details-container {
+    flex-direction: column;
+    padding: 30px 15px;
+    gap: 20px;
+}
+
+.details-container img {
+    width: 100%;
+}
+
+.car-info {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .hero {
+    padding: 80px 15px;
+}
+
+.hero h2 {
+    font-size: 35px;
+}
+    
+
+    .car-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .car-card {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .featured {
+        padding: 30px 15px;
+    }
+}
+.details-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+}
+
+.details-container img {
+    width: 450px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+.car-info a {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.car-info a:hover {
+    background-color: white;
+    color: red;
+}
+.car-info h3 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.car-info p {
+    color: #ccc;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+.contact-info {
+    text-align: center;
+    background-color: #1c1c1c;
+    width: 500px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.contact-info h2 {
+    color: red;
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    color: white;
+    margin-top: 30px;
+}
+
+.contact-info p {
+    color: #ccc;
+    margin: 15px 0;
+}
+
